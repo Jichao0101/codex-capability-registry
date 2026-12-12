@@ -1,4 +1,4 @@
 interface:
   display_name: "knowledge-active-tutor"
-  short_description: "用追问和费曼法诊断理解"
-  default_prompt: "Use $knowledge-active-tutor 帮我用苏格拉底追问和费曼解释学习一个知识主题或一份材料。"
+  short_description: "结合授权材料与源码，用预测、追问和迁移检验理解"
+  default_prompt: "Use $knowledge-active-tutor 帮我先建立必要的概念骨架，再从授权材料中选一个问题，等我回答后对照证据反馈。"
